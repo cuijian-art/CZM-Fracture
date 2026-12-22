@@ -1,0 +1,433 @@
+1
+
+   Abaqus 2022                                  Date 22-Nov-2026   Time 16:46:10
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+
+
+                         The Abaqus Software is a product of:
+
+                           Dassault Systemes SIMULIA Corp.
+                           1301 Atwood Avenue, Suite 101W
+                              Johnston, RI 02919, USA
+ 
+
+
+                   The Abaqus Software is available only under license
+                   from Dassault Systemes or its subsidiary and may be
+                   used or reproduced only in accordance with the terms
+                   of such license.
+ 
+                          On machine DESKTOP-5EFMMIP 
+                          you are authorized to run
+                          Abaqus/Standard until 31-Dec-2055
+
+                          Your site id is:  
+
+
+ 
+                    For assistance or any other information you may
+                    obtain contact information for your local office
+                    from the world wide web at:
+
+                      http://www.3ds.com/products/simulia/locations/
+
+ 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+                *                                                         * 
+                *                   *****************                     * 
+                *                   *  N O T I C E  *                     * 
+                *                   *****************                     * 
+                *                                                         * 
+                *                                                         * 
+                *                       Abaqus 2022                       * 
+                *                                                         * 
+                *          BUILD ID: 2021_09_16-01.57.30 176069           * 
+                *                                                         * 
+                *                                                         * 
+                *  Please make sure you are using                         * 
+                *  release Abaqus 2022 manuals                            * 
+                *  plus the notes accompanying this release.              * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+
+
+ 
+
+
+
+     PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   *******************************************************
+
+
+     END PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   ***********************************************************
+
+
+
+
+     OPTIONS BEING PROCESSED
+   ***************************
+
+
+  *userelement, nodes=8, type=U1, properties=9, variables=4, coordinates=3
+  *Node
+  *Element, type=C3D8
+  *Element, type=U1
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-1
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-10
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-11
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-12
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-13
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-14
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-15
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-16
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-17
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-18
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-19
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-2
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-20
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-21
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-22
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-23
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-24
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-25
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-26
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-27
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-28
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-29
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-3
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-30
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-4
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-5
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-6
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-7
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-8
+  *Elset, elset=ASSEMBLY_PART-1-1_GRAIN-9
+  *Elset, elset=ASSEMBLY_PART-1-1_PHASE-1
+  *Elset, elset=ASSEMBLY_PART-1-1_UEL
+  *Nset, nset=ASSEMBLY_X0
+  *Nset, nset=ASSEMBLY_X1
+  *Nset, nset=ASSEMBLY_Y0
+  *Nset, nset=ASSEMBLY_Z0
+  *material, name=MATERIAL-GRAIN1
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN2
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN3
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN4
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN5
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN6
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN7
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN8
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN9
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN10
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN11
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN12
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN13
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN14
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN15
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN16
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN17
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN18
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN19
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN20
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN21
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN22
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN23
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN24
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN25
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN26
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN27
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN28
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN29
+  *depvar
+  *usermaterial, constants=6
+  *material, name=MATERIAL-GRAIN30
+  *depvar
+  *usermaterial, constants=6
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-1, material=MATERIAL-GRAIN1
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-2, material=MATERIAL-GRAIN2
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-3, material=MATERIAL-GRAIN3
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-4, material=MATERIAL-GRAIN4
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-5, material=MATERIAL-GRAIN5
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-6, material=MATERIAL-GRAIN6
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-7, material=MATERIAL-GRAIN7
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-8, material=MATERIAL-GRAIN8
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-9, material=MATERIAL-GRAIN9
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-10, material=MATERIAL-GRAIN10
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-11, material=MATERIAL-GRAIN11
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-12, material=MATERIAL-GRAIN12
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-13, material=MATERIAL-GRAIN13
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-14, material=MATERIAL-GRAIN14
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-15, material=MATERIAL-GRAIN15
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-16, material=MATERIAL-GRAIN16
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-17, material=MATERIAL-GRAIN17
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-18, material=MATERIAL-GRAIN18
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-19, material=MATERIAL-GRAIN19
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-20, material=MATERIAL-GRAIN20
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-21, material=MATERIAL-GRAIN21
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-22, material=MATERIAL-GRAIN22
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-23, material=MATERIAL-GRAIN23
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-24, material=MATERIAL-GRAIN24
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-25, material=MATERIAL-GRAIN25
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-26, material=MATERIAL-GRAIN26
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-27, material=MATERIAL-GRAIN27
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-28, material=MATERIAL-GRAIN28
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-29, material=MATERIAL-GRAIN29
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-30, material=MATERIAL-GRAIN30
+  *userelement, nodes=8, type=U1, properties=9, variables=4, coordinates=3
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-1, material=MATERIAL-GRAIN1
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-2, material=MATERIAL-GRAIN2
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-3, material=MATERIAL-GRAIN3
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-4, material=MATERIAL-GRAIN4
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-5, material=MATERIAL-GRAIN5
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-6, material=MATERIAL-GRAIN6
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-7, material=MATERIAL-GRAIN7
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-8, material=MATERIAL-GRAIN8
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-9, material=MATERIAL-GRAIN9
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-10, material=MATERIAL-GRAIN10
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-11, material=MATERIAL-GRAIN11
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-12, material=MATERIAL-GRAIN12
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-13, material=MATERIAL-GRAIN13
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-14, material=MATERIAL-GRAIN14
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-15, material=MATERIAL-GRAIN15
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-16, material=MATERIAL-GRAIN16
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-17, material=MATERIAL-GRAIN17
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-18, material=MATERIAL-GRAIN18
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-19, material=MATERIAL-GRAIN19
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-20, material=MATERIAL-GRAIN20
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-21, material=MATERIAL-GRAIN21
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-22, material=MATERIAL-GRAIN22
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-23, material=MATERIAL-GRAIN23
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-24, material=MATERIAL-GRAIN24
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-25, material=MATERIAL-GRAIN25
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-26, material=MATERIAL-GRAIN26
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-27, material=MATERIAL-GRAIN27
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-28, material=MATERIAL-GRAIN28
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-29, material=MATERIAL-GRAIN29
+  *solidsection, elset=ASSEMBLY_PART-1-1_GRAIN-30, material=MATERIAL-GRAIN30
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *uelproperty, elset=ASSEMBLY_PART-1-1_UEL
+  *output, field, numberinterval=25
+  *output, history, frequency=1
+  *elementoutput
+  *elementoutput, directions=YES
+  *output, field, numberinterval=25
+  *output, history, frequency=1
+  *elementoutput
+  *elementoutput, directions=YES
+  *output, field, numberinterval=25
+  *output, history, frequency=1
+  *elementoutput
+  *elementoutput, directions=YES
+  *Step, name=Loading, nlgeom=YES, inc=10000
+  *output, field, numberinterval=25
+  *output, history, frequency=1
+  *Step, name=Loading, nlgeom=YES, inc=10000
+  *Step, name=Loading, nlgeom=YES, inc=10000
+  *static
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *controls, reset
+  *controls, parameters=FIELD, field=DISPLACEMENT
+  *controls, parameters=FIELD, field=HYDROSTATICFLUIDPRESSURE
+  *controls, parameters=FIELD, field=ROTATION
+  *controls, parameters=FIELD, field=ELECTRICALPOTENTIAL
+  *controls, parameters=TIMEINCREMENTATION
+  *output, field, numberinterval=25
+  *nodeoutput
+  *elementoutput
+  *elementoutput, directions=YES
+  *output, history, frequency=1
+  *nodeoutput, nset=ASSEMBLY_X1
+  *endstep
+
+ ***WARNING: OUTPUT AT EXACT, PREDEFINED TIME POINTS WAS REQUESTED IN THIS 
+             STEP. IN ORDER TO WRITE OUTPUT AT EXACT TIME POINTS SPECIFIED, 
+             Abaqus MIGHT USE TIME INCREMENTS SMALLER THAN THE MINIMUM TIME 
+             INCREMENT ALLOWED IN THE STEP. IN ADDITION, THE NUMBER OF 
+             INCREMENTS REQUIRED TO COMPLETE THE STEP WILL IN GENERAL INCREASE.
+
+ ***WARNING: THE *ELEMENT OUTPUT OPTION IS NOT SUPPORTED FOR USER ELEMENTS
+
+ ***WARNING: THE *ELEMENT OUTPUT OPTION IS NOT SUPPORTED FOR USER ELEMENTS
+
+ ***WARNING: THE *ELEMENT OUTPUT OPTION IS NOT SUPPORTED FOR USER ELEMENTS
+  *Step, name=Loading, nlgeom=YES, inc=10000
+  *static
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *endstep
+
+
+
+                            P R O B L E M   S I Z E
+
+
+          NUMBER OF ELEMENTS IS                                  4093
+          NUMBER OF NODES IS                                     5148
+          NUMBER OF NODES DEFINED BY THE USER                    5148
+          TOTAL NUMBER OF VARIABLES IN THE MODEL                15444
+          (DEGREES OF FREEDOM PLUS MAX NO. OF ANY LAGRANGE MULTIPLIER
+           VARIABLES. INCLUDE *PRINT,SOLVE=YES TO GET THE ACTUAL NUMBER.)
+
+
+
+                              END OF USER INPUT PROCESSING
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =  0.40000    
+       SYSTEM TIME (SEC)    =  0.10000    
+       TOTAL CPU TIME (SEC) =  0.50000    
+       WALLCLOCK TIME (SEC) =          0
+1
+
+   Abaqus 2022                                  Date 22-Nov-2026   Time 16:46:14
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+                                                                                               STEP    1  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       1     S T A T I C   A N A L Y S I S
+
+
+                                                                                          
+
+     AUTOMATIC TIME CONTROL WITH -
+          A SUGGESTED INITIAL TIME INCREMENT OF                1.000E-02
+          AND A TOTAL TIME PERIOD OF                            10.0    
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-05
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                 10.0    
+
+     LINEAR EQUATION SOLVER TYPE         DIRECT SPARSE
+
+          LARGE DISPLACEMENT THEORY WILL BE USED
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          4.19E+09               24                125
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+                              ANALYSIS COMPLETE
+                              WITH      4 WARNING MESSAGES ON THE DAT FILE
+                              AND      78 WARNING MESSAGES ON THE MSG FILE
+                                       72 WARNINGS ARE FOR NUMERICAL PROBLEMS
+                                        1 WARNINGS ARE FOR NEGATIVE EIGENVALUES
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =   2461.4    
+       SYSTEM TIME (SEC)    =   23.000    
+       TOTAL CPU TIME (SEC) =   2484.4    
+       WALLCLOCK TIME (SEC) =       2449
