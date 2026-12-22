@@ -1,0 +1,117 @@
+*Heading
+Verification of a two-solid / one-USER ELEMENT interface
+*User Element, nodes=4, type=U1, properties=9, coordinates=2, variables=2
+1,2
+*Node
+1, 0, 0
+2, 1.0, 0
+3, 1.0, 1
+4, 0, 1
+5, 1.0, 0
+6, 2, 0
+7, 2, 1
+8, 1.0, 1
+*Element, type=CPS4, elset=BULK
+1,1,2,3,4
+2,5,6,7,8
+*Element, type=U1, elset=INT0
+3,3,2,8,5
+*Uel Property, elset=INT0
+3,1e7,1e7,50,50,5,5,2,
+1.
+*Node
+11, 0, 2
+12, 1.0, 2
+13, 1.0, 3
+14, 0, 3
+15, 1.0, 2
+16, 2, 2
+17, 2, 3
+18, 1.0, 3
+*Element, type=CPS4, elset=BULK
+11,11,12,13,14
+12,15,16,17,18
+*Element, type=U1, elset=INT1
+13,13,12,18,15
+*Uel Property, elset=INT1
+3,1e7,1e7,100,100,5,5,2,
+1.
+*Node
+21, 0, 4
+22, 1.0, 4
+23, 1.0, 5
+24, 0, 5
+25, 1.0, 4
+26, 2, 4
+27, 2, 5
+28, 1.0, 5
+*Element, type=CPS4, elset=BULK
+21,21,22,23,24
+22,25,26,27,28
+*Element, type=U1, elset=INT2
+23,23,22,28,25
+*Uel Property, elset=INT2
+3,1e7,1e7,200,200,5,5,2,
+1.
+*Node
+31, 0, 6
+32, 1.0, 6
+33, 1.0, 7
+34, 0, 7
+35, 1.0, 6
+36, 2, 6
+37, 2, 7
+38, 1.0, 7
+*Element, type=CPS4, elset=BULK
+31,31,32,33,34
+32,35,36,37,38
+*Element, type=U1, elset=INT3
+33,33,32,38,35
+*Uel Property, elset=INT3
+3,1e7,1e7,100,100,0.5,0.5,2,
+1.
+*Node
+41, 0, 8
+42, 1.0, 8
+43, 1.0, 9
+44, 0, 9
+45, 1.0, 8
+46, 2, 8
+47, 2, 9
+48, 1.0, 9
+*Element, type=CPS4, elset=BULK
+41,41,42,43,44
+42,45,46,47,48
+*Element, type=U1, elset=INT4
+43,43,42,48,45
+*Uel Property, elset=INT4
+3,1e7,1e7,100,100,2.5,2.5,2,
+1.
+*Solid Section,elset=BULK, material=ELASTIC
+1.
+*Material,name=ELASTIC
+*Elastic
+200000.,0.3
+*Nset,nset=LEFT
+1,4,11,14,21,24,31,34,41,44
+*Nset,nset=RIGHT
+6,7,16,17,26,27,36,37,46,47
+*Nset,nset=BOTTOM
+1,2,5,6,11,12,15,16,21,22,25,26
+31,32,35,36,41,42,45,46
+*Boundary
+LEFT,1,1
+BOTTOM,2,2
+*Step, name=Loading,nlgeom=NO,inc=20000
+*Static
+0.0002, 10., 1.e-9, 0.025
+*Controls, parameters=field, field=displacement
+, 1.
+*Boundary
+RIGHT,1,1,0.2
+*Output,field,frequency=1
+*Node Output
+U,RF
+*Element Output,elset=BULK
+S
+*End Step

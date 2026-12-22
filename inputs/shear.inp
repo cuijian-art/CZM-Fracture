@@ -1,0 +1,49 @@
+*Heading
+Verification of a two-solid / one-USER ELEMENT interface
+*User Element, nodes=4, type=U1, properties=9, coordinates=2, variables=2
+1,2
+*Node
+1, 0, 0
+2, 1.0, 0
+3, 1.0, 1
+4, 0, 1
+5, 1.0, 0
+6, 2, 0
+7, 2, 1
+8, 1.0, 1
+*Element, type=CPS4, elset=BULK
+1,1,2,3,4
+2,5,6,7,8
+*Element, type=U1, elset=INT0
+3,3,2,8,5
+*Uel Property, elset=INT0
+3,1e7,1e7,100,100,5,5,2,
+1.
+*Solid Section,elset=BULK, material=ELASTIC
+1.
+*Material,name=ELASTIC
+*Elastic
+200000.,0.3
+*Nset,nset=LEFT
+1,4
+*Nset,nset=RIGHT
+6,7
+*Nset,nset=BOTTOM
+1,2,5,6
+*Boundary
+LEFT,1,1
+LEFT,2,2
+RIGHT,1,1
+*Step, name=Loading,nlgeom=NO,inc=20000
+*Static
+0.0002, 10., 1.e-9, 0.025
+*Controls, parameters=field, field=displacement
+, 1.
+*Boundary
+RIGHT,2,2,0.2
+*Output,field,frequency=1
+*Node Output
+U,RF
+*Element Output,elset=BULK
+S
+*End Step
