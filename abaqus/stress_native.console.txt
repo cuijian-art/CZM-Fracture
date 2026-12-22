@@ -1,0 +1,43 @@
+**********************************************************************
+** Visual Studio 2019 Developer Command Prompt v16.4.27
+** Copyright (c) 2019 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64_x86'
+
+Intel(R) Trace Analyzer and Collector 2020 Update 3 for Windows* OS for Intel(R) 64 applications
+Copyright (C) 1996-2020 Intel Corporation. All rights reserved.
+
+
+Intel(R) MPI Library 2019 Update 9 for Windows* Target Build Environment for Intel(R) 64 applications
+Copyright 2007-2020 Intel Corporation.
+
+Copyright (C) 1985-2019 Intel Corporation. All rights reserved.
+Intel(R) Compiler 19.1 Update 3 (package 311)
+
+**********************************************************************
+** Visual Studio 2019 Developer Command Prompt v16.4.27
+** Copyright (c) 2019 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Analysis initiated from SIMULIA established products
+Abaqus JOB stress_native
+Abaqus 2022
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 5 tokens from Flexnet server localhost.
+<9979 out of 9999 licenses remain available>.
+Begin Analysis Input File Processor
+11/22/2026 4:47:42 PM
+Run pre.exe
+11/22/2026 4:47:45 PM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/22/2026 4:47:45 PM
+Run standard.exe
+11/22/2026 4:48:00 PM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+11/22/2026 4:48:02 PM
+Run SMASimUtility.exe
+11/22/2026 4:48:02 PM
+End SIM Wrap-up
+Abaqus JOB stress_native COMPLETED
